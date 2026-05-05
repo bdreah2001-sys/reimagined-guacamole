@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استمارة تقييم برنامج تدريبي</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .container { max-width: 800px; background: #fff; margin: auto; padding: 30px; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 10px; margin-bottom: 20px; }
+        .header h2 { margin: 5px 0; color: #2c3e50; }
+        .section-title { background: #eee; padding: 8px; font-weight: bold; border: 1px solid #333; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table, th, td { border: 1px solid #333; }
+        th, td { padding: 10px; text-align: center; }
+        .info-table td { text-align: right; width: 50%; }
+        .evaluation-table th { background: #f9f9f9; }
+        .statement-col { text-align: right; width: 40%; }
+        input[type="text"], input[type="date"] { width: 90%; border: none; border-bottom: 1px dotted #000; outline: none; }
+        .footer-btn { margin-top: 30px; text-align: center; }
+        button { padding: 10px 25px; background-color: #2c3e50; color: white; border: none; cursor: pointer; font-size: 16px; }
+        @media print { .footer-btn { display: none; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <p>وزارة التعليم - الإدارة العامة للتعليم بمحافظة جدة</p>
+        <h2>استمارة تقييم برنامج تدريبي</h2>
+    </div>
+
+    <!-- أولاً: معلومات عامة -->
+    <div class="section-title">أولاً : معلومات عامة</div>
+    <table class="info-table">
+        <tr>
+            <td>الاسم (اختياري): <input type="text"></td>
+            <td>التخصص: <input type="text"></td>
+        </tr>
+        <tr>
+            <td>المسمى الوظيفي: <input type="text"></td>
+            <td>اسم البرنامج: <input type="text"></td>
+        </tr>
+        <tr>
+            <td>مكان الانعقاد: <input type="text"></td>
+            <td>مدة البرنامج / تاريخ الانعقاد: <input type="text"></td>
+        </tr>
+    </table>
+
+    <!-- ثانياً: تقييم المحاضر -->
+    <div class="section-title">ثانياً: تقييم المحاضر</div>
+    <table class="evaluation-table">
+        <tr>
+            <th class="statement-col">البيان</th>
+            <th>ممتاز</th>
+            <th>جيد جداً</th>
+            <th>جيد</th>
+            <th>متوسط</th>
+            <th>ضعيف</th>
+        </tr>
+        <!-- البيانات كما وردت في الصورة -->
+        <tr>
+            <td class="statement-col">1. إلمام المدرب بمواضيع البرنامج</td>
+            <td><input type="radio" name="q1"></td><td><input type="radio" name="q1"></td>
+            <td><input type="radio" name="q1"></td><td><input type="radio" name="q1"></td>
+            <td><input type="radio" name="q1"></td>
+        </tr>
+        <tr>
+            <td class="statement-col">2. قدرة المدرب على توصيل المعلومات</td>
+            <td><input type="radio" name="q2"></td><td><input type="radio" name="q2"></td>
+            <td><input type="radio" name="q2"></td><td><input type="radio" name="q2"></td>
+            <td><input type="radio" name="q2"></td>
+        </tr>
+        <tr>
+            <td class="statement-col">3. طريقة تنظيم العرض (وضوح وكفاية)</td>
+            <td><input type="radio" name="q3"></td><td><input type="radio" name="q3"></td>
+            <td><input type="radio" name="q3"></td><td><input type="radio" name="q3"></td>
+            <td><input type="radio" name="q3"></td>
+        </tr>
+    </table>
+
+    <!-- ثالثاً: تقييم البرنامج التدريبي -->
+    <div class="section-title">ثالثاً: تقييم البرنامج التدريبي</div>
+    <table class="evaluation-table">
+        <tr>
+            <th class="statement-col">البيان</th>
+            <th>ممتاز</th>
+            <th>جيد جداً</th>
+            <th>جيد</th>
+            <th>متوسط</th>
+            <th>ضعيف</th>
+        </tr>
+        <tr>
+            <td class="statement-col">1. محتوى البرنامج التدريبي</td>
+            <td><input type="radio" name="p1"></td><td><input type="radio" name="p1"></td>
+            <td><input type="radio" name="p1"></td><td><input type="radio" name="p1"></td>
+            <td><input type="radio" name="p1"></td>
+        </tr>
+        <tr>
+            <td class="statement-col">2. المادة العلمية التي وزعت</td>
+            <td><input type="radio" name="p2"></td><td><input type="radio" name="p2"></td>
+            <td><input type="radio" name="p2"></td><td><input type="radio" name="p2"></td>
+            <td><input type="radio" name="p2"></td>
+        </tr>
+        <tr>
+            <td class="statement-col">3. تحقيق أهداف البرنامج</td>
+            <td><input type="radio" name="p3"></td><td><input type="radio" name="p3"></td>
+            <td><input type="radio" name="p3"></td><td><input type="radio" name="p3"></td>
+            <td><input type="radio" name="p3"></td>
+        </tr>
+    </table>
+
+    <div class="footer-btn">
+        <button onclick="window.print()">طباعة النموذج</button>
+    </div>
+</div>
+
+</body>
+</html>

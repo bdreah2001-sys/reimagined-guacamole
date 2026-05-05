@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>صلاحية المنتجات الغذائية</title>
+
+<style>
+body {
+  font-family: "Tahoma", sans-serif;
+  background: #f4f9ff;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #2b6cb0;
+}
+.activity {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: #edf2f7;
+}
+button {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background: #2f855a;
+}
+.correct {
+  color: green;
+  font-weight: bold;
+}
+.wrong {
+  color: red;
+  font-weight: bold;
+}
+</style>
+
+<script>
+function checkAnswers() {
+  const q1 = document.getElementById("q1").value;
+  const q2 = document.getElementById("q2").value;
+  const q3 = document.getElementById("q3").value;
+
+  if (q1 === "الإنتاج" && q2 === "الصلاحية" && q3 === "الغذائية") {
+    document.getElementById("result").innerHTML = "إجابات صحيحة ✅";
+    document.getElementById("result").className = "correct";
+  } else {
+    document.getElementById("result").innerHTML = "حاول مرة أخرى ❌";
+    document.getElementById("result").className = "wrong";
+  }
+}
+</script>
+</head>
+
+<body>
+<div class="container">
+<h1>صلاحية المنتجات الغذائية</h1>
+
+<div class="activity">
+<h3>🟦 النشاط الأول: أكمل الفراغ</h3>
+<p>1. تاريخ <input id="q1"> هو اليوم الذي تم فيه تصنيع المنتج.</p>
+<p>2. لا يجوز تناول الغذاء بعد انتهاء تاريخ <input id="q2">.</p>
+<p>3. قراءة البطاقة <input id="q3"> تساعدنا في المحافظة على صحتنا.</p>
+<button onclick="checkAnswers()">تحقق من الإجابات</button>
+<p id="result"></p>
+</div>
+
+<div class="activity">
+<h3>🟩 النشاط الثاني: اختر السلوك الصحيح</h3>
+<input type="radio" name="behavior"> شراء منتج منتهي الصلاحية<br>
+<input type="radio" name="behavior" checked> قراءة تاريخ الانتهاء قبل الشراء ✅<br>
+<input type="radio" name="behavior"> ترك الطعام مكشوفًا
+</div>
+
+</div>
+</body>
+</html>
+
+
+
+
